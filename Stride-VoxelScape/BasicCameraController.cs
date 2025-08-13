@@ -53,8 +53,9 @@ public class BasicCameraController : SyncScript
 
     public override void Update()
     {
-        ProcessInput();
-        UpdateTransform();
+        // Intentionally left blank to disable the script
+        // ProcessInput();
+        // UpdateTransform();
     }
 
     private void ProcessInput()
